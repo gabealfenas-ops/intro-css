@@ -1,2 +1,8 @@
-# intro-css
-Esse repositório aborda os fundamentos do css
+# Introdução ao CSS
+Esse repositório aborda os fundamentos do **CSS(Cascading Style Sheets)**
+
+Vimos as principais formas de trabalhar com o CSS:
+
+- CSS Inline
+- CSS Interno
+- CSS Externo
