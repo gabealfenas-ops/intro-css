@@ -1,0 +1,19 @@
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h2{
+    /* color - aplica uma cor no texto do elemtno selecionado */
+    color: blueviolet;
+
+}
+
+section{
+    /* background-color - aplica uma cor de fundo no elemtno selecionado */
+    background-color: blanchedalmond;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
